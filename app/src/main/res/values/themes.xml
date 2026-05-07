@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main app theme -->
+    <style name="Theme.SmartDrugInventory" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/green_primary</item>
+        <item name="colorPrimaryDark">@color/green_dark</item>
+        <item name="colorPrimaryVariant">@color/green_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/green_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/green_primary</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:fontFamily">sans-serif</item>
+
+        <!-- TextInputLayout accent -->
+        <item name="colorControlActivated">@color/green_primary</item>
+        <item name="colorControlHighlight">@color/green_light</item>
+
+        <!-- Chip style -->
+        <item name="chipStyle">@style/SmartChip</item>
+
+        <!-- Bottom Nav -->
+        <item name="bottomNavigationStyle">@style/SmartBottomNav</item>
+    </style>
+
+    <!-- Splash screen theme (no action bar, full green) -->
+    <style name="Theme.SmartDrugInventory.Splash" parent="Theme.SmartDrugInventory">
+        <item name="android:windowBackground">@color/green_primary</item>
+        <item name="android:statusBarColor">@color/green_primary</item>
+        <item name="android:navigationBarColor">@color/green_primary</item>
+    </style>
+
+    <!-- Chip style -->
+    <style name="SmartChip" parent="Widget.MaterialComponents.Chip.Filter">
+        <item name="chipBackgroundColor">@drawable/chip_state_color</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipStrokeColor">@color/green_secondary</item>
+        <item name="android:textColor">@drawable/chip_text_state_color</item>
+        <item name="chipCornerRadius">16dp</item>
+    </style>
+
+    <!-- Bottom Nav style -->
+    <style name="SmartBottomNav" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="elevation">8dp</item>
+        <item name="itemRippleColor">@color/green_light</item>
+        <item name="itemActiveIndicatorStyle">@style/SmartActiveIndicator</item>
+    </style>
+
+    <style name="SmartActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/green_light</item>
+    </style>
+
+    <!-- DatePicker theme -->
+    <style name="DatePickerTheme" parent="Theme.AppCompat.Light.Dialog">
+        <item name="colorAccent">@color/green_primary</item>
+        <item name="android:datePickerStyle">@style/SmartDatePicker</item>
+    </style>
+
+    <style name="SmartDatePicker" parent="android:Widget.Material.DatePicker">
+        <item name="android:headerBackground">@color/green_primary</item>
+    </style>
+
+    <!-- Dialog style -->
+    <style name="SmartDialog" parent="Theme.MaterialComponents.Light.Dialog">
+        <item name="colorPrimary">@color/green_primary</item>
+        <item name="buttonBarPositiveButtonStyle">@style/SmartDialogButton</item>
+    </style>
+
+    <style name="SmartDialogButton" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/green_primary</item>
+    </style>
+
+</resources>

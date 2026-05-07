@@ -1,0 +1,378 @@
+[
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_calendar.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_calendar.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_item_dropdown.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\item_dropdown.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_include_detail_row.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\include_detail_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_activity_vendor_detail.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_vendor_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_activity_medicine_detail.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_medicine_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_text_secondary_list.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\text_secondary_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_fragment_dashboard.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_green_primary_list.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\green_primary_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_filter.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_filter.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_dialog_edit_profile.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\dialog_edit_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_white_pill.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_white_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_icon_purple.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_icon_purple.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_activity_vendor_management.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_vendor_management.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_white_list.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\white_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_icon_blue.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_icon_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_fragment_analytics.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\fragment_analytics.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_shopping_cart.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_shopping_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\menu_menu_vendor_management.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\menu\\menu_vendor_management.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_circle_white_20.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_circle_white_20.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_purple_list.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\purple_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_item_vendor.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\item_vendor.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_email.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_email.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_search.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bottom_nav_selector.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bottom_nav_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_chip_text_state_color.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\chip_text_state_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\menu_menu_purchase_order.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\menu\\menu_purchase_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_amber_primary_list.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\amber_primary_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_logo_box.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_logo_box.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_red_primary_list.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\red_primary_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_activity_add_vendor.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_add_vendor.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_badge_preferred.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\badge_preferred.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_amber_summary.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_amber_summary.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_search_bar.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_search_bar.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_google.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_google.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_item_alert_preview.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\item_alert_preview.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_icon_red.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_icon_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ripple_selector.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ripple_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_star.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_star.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_notification.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_chip_state_color.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\chip_state_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_badge.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_pending.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_pending.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_fragment_alerts.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\fragment_alerts.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_status_badge.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\status_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_activity_purchase_order_detail.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_purchase_order_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_dot_blue.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_dot_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_dialog_notification_settings.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\dialog_notification_settings.xml"
+    },
+    {
+        "merged": "com.smartdrug.inventory.app-debug-76:/layout_activity_add_purchase_order.xml.flat",
+        "source": "com.smartdrug.inventory.app-main-78:/layout/activity_add_purchase_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_item_purchase_order.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\item_purchase_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\menu_menu_vendor_detail.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\menu\\menu_vendor_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_visibility.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_visibility.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_item_alert.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\item_alert.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_fragment_inventory.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\fragment_inventory.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_arrow_back.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_arrow_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_dot_red.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_dot_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_activity_purchase_order.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_purchase_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_blue_primary_list.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\blue_primary_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_white_pill_alpha.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_white_pill_alpha.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_dot_green.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_dot_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_analytics.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_analytics.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_item_medicine.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\item_medicine.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_refresh.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_refresh.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_clinic.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_clinic.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_icon_green.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_icon_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_activity_add_purchase_order.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_add_purchase_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_circle_red.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\circle_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_avatar_circle.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_avatar_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_dot_amber.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_dot_amber.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_notifications.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_notifications.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_warning.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_warning.xml"
+    },
+    {
+        "merged": "com.smartdrug.inventory.app-debug-76:/layout_activity_purchase_order_detail.xml.flat",
+        "source": "com.smartdrug.inventory.app-main-78:/layout/activity_purchase_order_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_medicine_logo.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_medicine_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_activity_auth.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_auth.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_inventory.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_inventory.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_logout.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_logout.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_pill.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_visibility_off.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_visibility_off.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_ic_edit.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\ic_edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_icon_amber.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_icon_amber.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\layout_activity_add_medicine.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_add_medicine.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_alert_preview.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_alert_preview.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-debug-76:\\drawable_bg_tab_active.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\drawable\\bg_tab_active.xml"
+    }
+]

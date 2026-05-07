@@ -1,0 +1,30 @@
+<navigation
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+android:id="@+id/nav_graph"
+app:startDestination="@id/dashboardFragment" >
+<fragment
+    android:id="@+id/dashboardFragment"
+    android:name="com.smartdrug.inventory.fragments.DashboardFragment"
+    android:label="Home" />
+<fragment
+    android:id="@+id/inventoryFragment"
+    android:name="com.smartdrug.inventory.fragments.InventoryFragment"
+    android:label="Inventory" />
+<fragment
+    android:id="@+id/alertsFragment"
+    android:name="com.smartdrug.inventory.fragments.AlertsFragment"
+    android:label="Alerts" />
+<fragment
+    android:id="@+id/analyticsFragment"
+    android:name="com.smartdrug.inventory.fragments.AnalyticsFragment"
+    android:label="Analytics" />
+<fragment
+    android:id="@+id/profileFragment"
+    android:name="com.smartdrug.inventory.fragments.ProfileFragment"
+    android:label="Profile" />
+<activity
+    android:id="@+id/vendorManagementActivity"
+    android:name="com.smartdrug.inventory.activities.VendorManagementActivity"
+    android:label="Vendor Management" />
+</navigation>

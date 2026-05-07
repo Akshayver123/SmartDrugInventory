@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Drug Inventory</string>
+    <string name="tagline">Safe. Smart. Reliable.</string>
+
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Create Account</string>
+    <string name="email">Email Address</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="google_sign_in">Continue with Google</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="no_account">Don\'t have an account? Create Account</string>
+
+    <!-- Dashboard -->
+    <string name="total_medicines">Total Medicines</string>
+    <string name="expiring_soon">Expiring Soon</string>
+    <string name="low_stock">Low Stock Items</string>
+    <string name="active_alerts">Active Alerts</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="add_medicine">+ Add Medicine</string>
+    <string name="add_stock">+ Add Stock</string>
+
+    <!-- Inventory -->
+    <string name="inventory">Inventory</string>
+    <string name="search_hint">Search medicine, batch, supplier…</string>
+    <string name="no_medicines">No medicines found.\nTap + to add your first medicine.</string>
+    <string name="filter_all">All</string>
+    <string name="filter_in_stock">In Stock</string>
+    <string name="filter_expiring">Expiring Soon</string>
+    <string name="filter_low_stock">Low Stock</string>
+    <string name="filter_expired">Expired</string>
+
+    <!-- Medicine Form -->
+    <string name="medicine_name">Medicine Name *</string>
+    <string name="generic_name">Generic Name</string>
+    <string name="batch_number">Batch Number *</string>
+    <string name="category">Category</string>
+    <string name="manufacturer">Manufacturer</string>
+    <string name="supplier">Supplier Name</string>
+    <string name="quantity">Quantity *</string>
+    <string name="min_stock">Min Stock Alert</string>
+    <string name="unit_price">Unit Price (₹)</string>
+    <string name="mrp">MRP (₹)</string>
+    <string name="expiry_date">Expiry Date *</string>
+    <string name="manufacture_date">Manufacture Date</string>
+    <string name="storage_location">Storage Location (Shelf / Rack)</string>
+    <string name="description">Description / Notes</string>
+    <string name="save_medicine">Save Medicine</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Alerts -->
+    <string name="alerts">Alerts</string>
+    <string name="no_alerts">✅ No active alerts!</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="restock">Restock</string>
+    <string name="tab_all">All</string>
+    <string name="tab_expiry">Expiry</string>
+    <string name="tab_stock">Stock</string>
+
+    <!-- Analytics -->
+    <string name="analytics">Analytics</string>
+    <string name="most_used">Most Used Drug</string>
+    <string name="most_expired">Expired Items</string>
+    <string name="total_value">Total Value (₹)</string>
+    <string name="waste_percent">Expiry Waste %</string>
+    <string name="chart_category">Drug Category Distribution</string>
+    <string name="chart_usage">Monthly Usage</string>
+    <string name="chart_stock">Stock Trends</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="change_password">Change Password</string>
+    <string name="notification_settings">Notification Settings</string>
+    <string name="export_reports">Export Reports</string>
+    <string name="about">About &amp; Help</string>
+    <string name="logout">Logout</string>
+    <string name="app_version">App Version 1.0.0</string>
+
+    <!-- Google Web Client ID placeholder -->
+    <string name="default_web_client_id">593207940432-8iq5977meecovkom32v2mqqskvdu009a.apps.googleusercontent.com</string>
+</resources>

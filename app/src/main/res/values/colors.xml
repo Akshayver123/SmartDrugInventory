@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Green -->
+    <color name="green_primary">#2E7D32</color>
+    <color name="green_secondary">#66BB6A</color>
+    <color name="green_light">#E8F5E9</color>
+    <color name="green_dark">#1B5E20</color>
+    <color name="orange_primary">#F57C00</color>
+    <color name="orange_warning">#FB8C00</color>
+
+    <!-- Amber / Warning -->
+    <color name="amber_primary">#F9A825</color>
+    <color name="amber_light">#FFF8E1</color>
+    <color name="amber_dark">#F57F17</color>
+
+    <!-- Red / Critical -->
+    <color name="red_primary">#D32F2F</color>
+    <color name="red_light">#FFEBEE</color>
+    <color name="red_dark">#C62828</color>
+
+    <!-- Blue / Info -->
+    <color name="blue_primary">#1565C0</color>
+    <color name="blue_light">#E3F2FD</color>
+
+    <!-- Neutral -->
+    <color name="background">#F5F7F6</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#1B1B1B</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="surface">#FFFFFF</color>
+
+    <color name="purple_primary">#7B1FA2</color>
+
+    <!-- Status bar / system -->
+    <color name="statusBarColor">#2E7D32</color>
+    <color name="colorPrimary">#2E7D32</color>
+    <color name="colorPrimaryDark">#1B5E20</color>
+    <color name="colorAccent">#66BB6A</color>
+</resources>

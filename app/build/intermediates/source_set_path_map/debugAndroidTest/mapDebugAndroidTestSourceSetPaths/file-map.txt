@@ -1,0 +1,8 @@
+com.smartdrug.inventory.test.app-jetified-tracing-1.2.0-0 C:\Users\hp\.gradle\caches\8.13\transforms\1a55ec660e244fb8a09f5614be1152a6\transformed\jetified-tracing-1.2.0\res
+com.smartdrug.inventory.test.app-jetified-core-1.5.0-1 C:\Users\hp\.gradle\caches\8.13\transforms\379bf815d95c16846d12a3c493922ce1\transformed\jetified-core-1.5.0\res
+com.smartdrug.inventory.test.app-jetified-annotation-experimental-1.4.1-2 C:\Users\hp\.gradle\caches\8.13\transforms\96d0d36d8ec7f116522c32622d82e165\transformed\jetified-annotation-experimental-1.4.1\res
+com.smartdrug.inventory.test.app-androidTest-3 D:\SMART_DRUG\SmartDrugInventory\app\build\generated\res\resValues\androidTest\debug
+com.smartdrug.inventory.test.app-updated_navigation_xml-4 D:\SMART_DRUG\SmartDrugInventory\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.smartdrug.inventory.test.app-mergeDebugAndroidTestResources-5 D:\SMART_DRUG\SmartDrugInventory\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.smartdrug.inventory.test.app-mergeDebugAndroidTestResources-6 D:\SMART_DRUG\SmartDrugInventory\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.smartdrug.inventory.test.app-debugAndroidTest-7 D:\SMART_DRUG\SmartDrugInventory\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

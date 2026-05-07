@@ -1,0 +1,110 @@
+[
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\activity_medicine_detail.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_medicine_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\dialog_notification_settings.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\dialog_notification_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\activity_add_vendor.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_add_vendor.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\item_alert_preview.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\item_alert_preview.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\activity_auth.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_auth.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\include_detail_row.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\include_detail_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\fragment_alerts.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\fragment_alerts.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\fragment_dashboard.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\item_dropdown.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\item_dropdown.xml"
+    },
+    {
+        "merged": "com.smartdrug.inventory.app-mergeDebugResources-75:/layout/activity_purchase_order_detail.xml",
+        "source": "com.smartdrug.inventory.app-main-78:/layout/activity_purchase_order_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\fragment_inventory.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\fragment_inventory.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\item_purchase_order.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\item_purchase_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\fragment_analytics.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\fragment_analytics.xml"
+    },
+    {
+        "merged": "com.smartdrug.inventory.app-mergeDebugResources-75:/layout/activity_add_purchase_order.xml",
+        "source": "com.smartdrug.inventory.app-main-78:/layout/activity_add_purchase_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\item_medicine.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\item_medicine.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\activity_vendor_management.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_vendor_management.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\dialog_edit_profile.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\dialog_edit_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\item_alert.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\item_alert.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\item_vendor.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\item_vendor.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\activity_purchase_order.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_purchase_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\activity_purchase_order_detail.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_purchase_order_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\activity_add_medicine.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_add_medicine.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\activity_vendor_detail.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_vendor_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-mergeDebugResources-75:\\layout\\activity_add_purchase_order.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.13\\com.smartdrug.inventory.app-main-78:\\layout\\activity_add_purchase_order.xml"
+    }
+]
